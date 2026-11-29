@@ -1,9 +1,3 @@
-# =======================
-# 실습1: 공분산 행렬 계산 (n으로 나눔)
-# 붓꽃 setosa 꽃잎 길이(x1), 너비(x2) 10개
-# 평균 제거 -> C = X^T X / n -> np.cov(ddof=0)로 검산
-# =======================
-
 import numpy as np
 np.set_printoptions(precision=4, floatmode="fixed", suppress=True)
 # 1. 원본 데이터: 각 행은 관측값, 각 열은 x1과 x2

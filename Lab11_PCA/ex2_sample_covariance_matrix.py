@@ -1,9 +1,3 @@
-# =======================
-# 실습2: 표본 공분산 행렬 계산 (n-1로 나눔)
-# 데이터 (1,2), (2,6), (3,9), (5,12)
-# 평균 제거 -> C = X^T X / (n-1) -> np.cov(ddof=1)로 검산
-# =======================
-
 import numpy as np
 np.set_printoptions(precision=4, floatmode="fixed", suppress=True)
 
