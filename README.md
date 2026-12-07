@@ -19,3 +19,4 @@
 | 6 | [Lab06_ConfusionMatrix](./Lab06_ConfusionMatrix) | Confusion Matrix와 Machine Learning 측정 지표 이해 (Python3) |
 | 11 | [Lab11_PCA](./Lab11_PCA) | PCA 공분산 행렬 (Python3) |
 | 12 | [Lab12_Perceptron](./Lab12_Perceptron) | 퍼셉트론 (Python3) |
+| 13 | [Lab13_ChainRule](./Lab13_ChainRule) | 다중 선형회귀, 체인룰 (Python3) |
